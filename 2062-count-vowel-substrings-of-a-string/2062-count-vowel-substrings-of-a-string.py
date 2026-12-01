@@ -1,23 +1,28 @@
 class Solution:
     def countVowelSubstrings(self, word: str) -> int:
-        VOWELS = 'aeiou'
-        window = {v: 0 for v in VOWELS}
+        if len(word) < 5:
+            return 0
 
-        res = l = 0
+        VOWELS = 'aeiou'
+        freq = {}
+        res = l = start = 0
+
         for r, c in enumerate(word):
-            if c not in 'aeiou':
-                window = {v: 0 for v in VOWELS}
+            if c not in VOWELS:
+                freq.clear()
+                l = start = r + 1
                 continue
             
-            if all(window[v] == 0 for v in VOWELS):
-                l = start = r
+            if c in VOWELS:
+                freq[c] = freq.get(c, 0) + 1
             
-            window[c] += 1
-            while all(window[v] > 0 for v in VOWELS) and window[word[l]] > 1:
-                window[word[l]] -= 1
+            while len(freq) == 5:
+                freq[word[l]] -= 1
+                if freq[word[l]] == 0:
+                    del freq[word[l]]
+                
                 l += 1
             
-            if all(window[v] > 0 for v in VOWELS):
-                res += l - start + 1
+            res += l - start
         
         return res
