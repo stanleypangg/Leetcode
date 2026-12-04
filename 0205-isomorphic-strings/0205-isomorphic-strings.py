@@ -1,15 +1,16 @@
 class Solution:
     def isIsomorphic(self, s: str, t: str) -> bool:
-        hashmap = {}
-        seen = set()
+        char_index_s = {}
+        char_index_t = {}
 
-        for char_s, char_t in zip(s, t):
-            if char_s not in hashmap:
-                if char_t in seen:
-                    return False
-                hashmap[char_s] = char_t
-                seen.add(char_t)
-            elif hashmap[char_s] != char_t:
+        for i in range(len(s)):
+            if s[i] not in char_index_s:
+                char_index_s[s[i]] = i
+            
+            if t[i] not in char_index_t:
+                char_index_t[t[i]] = i
+            
+            if char_index_s[s[i]] != char_index_t[t[i]]:
                 return False
-        
+
         return True
