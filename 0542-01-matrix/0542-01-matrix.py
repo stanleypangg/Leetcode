@@ -11,15 +11,12 @@ class Solution:
                 else:
                     mat[r][c] = -1
 
-        depth = 0
         while q:
-            depth += 1
-            for _ in range(len(q)):
-                r, c = q.popleft()
-                for dr, dc in DIRS:
-                    nr, nc = r + dr, c + dc
-                    if (0 <= nr < m) and (0 <= nc < n) and mat[nr][nc] < 0:
-                        q.append((nr, nc))
-                        mat[nr][nc] = depth
+            r, c = q.popleft()
+            for dr, dc in DIRS:
+                nr, nc = r + dr, c + dc
+                if (0 <= nr < m) and (0 <= nc < n) and mat[nr][nc] == -1:
+                    q.append((nr, nc))
+                    mat[nr][nc] = mat[r][c] + 1
 
         return mat
