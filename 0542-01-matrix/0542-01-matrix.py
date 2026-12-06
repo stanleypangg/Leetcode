@@ -3,13 +3,13 @@ class Solution:
         DIRS = ((0, 1), (1, 0), (-1, 0), (0, -1))
         m, n = len(mat), len(mat[0])
         q = deque()
-        visited = set()
 
         for r in range(m):
             for c in range(n):
                 if mat[r][c] == 0:
                     q.append((r, c))
-                    visited.add((r, c))
+                else:
+                    mat[r][c] = -1
 
         depth = 0
         while q:
@@ -18,9 +18,8 @@ class Solution:
                 r, c = q.popleft()
                 for dr, dc in DIRS:
                     nr, nc = r + dr, c + dc
-                    if (0 <= nr < m) and (0 <= nc < n) and (nr, nc) not in visited:
+                    if (0 <= nr < m) and (0 <= nc < n) and mat[nr][nc] < 0:
                         q.append((nr, nc))
                         mat[nr][nc] = depth
-                        visited.add((nr, nc))
 
         return mat
