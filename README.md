@@ -100,6 +100,7 @@
 | [0496-next-greater-element-i](https://github.com/stanleypangg/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/stanleypangg/Leetcode/tree/master/0498-diagonal-traverse) |
 | [0500-keyboard-row](https://github.com/stanleypangg/Leetcode/tree/master/0500-keyboard-row) |
+| [0542-01-matrix](https://github.com/stanleypangg/Leetcode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/stanleypangg/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0582-kill-process](https://github.com/stanleypangg/Leetcode/tree/master/0582-kill-process) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/stanleypangg/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -893,6 +894,7 @@
 | [0422-valid-word-square](https://github.com/stanleypangg/Leetcode/tree/master/0422-valid-word-square) |
 | [0463-island-perimeter](https://github.com/stanleypangg/Leetcode/tree/master/0463-island-perimeter) |
 | [0498-diagonal-traverse](https://github.com/stanleypangg/Leetcode/tree/master/0498-diagonal-traverse) |
+| [0542-01-matrix](https://github.com/stanleypangg/Leetcode/tree/master/0542-01-matrix) |
 | [0694-number-of-distinct-islands](https://github.com/stanleypangg/Leetcode/tree/master/0694-number-of-distinct-islands) |
 | [0695-max-area-of-island](https://github.com/stanleypangg/Leetcode/tree/master/0695-max-area-of-island) |
 | [0723-candy-crush](https://github.com/stanleypangg/Leetcode/tree/master/0723-candy-crush) |
@@ -1190,6 +1192,7 @@
 | [0433-minimum-genetic-mutation](https://github.com/stanleypangg/Leetcode/tree/master/0433-minimum-genetic-mutation) |
 | [0449-serialize-and-deserialize-bst](https://github.com/stanleypangg/Leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0463-island-perimeter](https://github.com/stanleypangg/Leetcode/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/stanleypangg/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/stanleypangg/Leetcode/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/stanleypangg/Leetcode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0582-kill-process](https://github.com/stanleypangg/Leetcode/tree/master/0582-kill-process) |
@@ -1351,6 +1354,7 @@
 | [0396-rotate-function](https://github.com/stanleypangg/Leetcode/tree/master/0396-rotate-function) |
 | [0416-partition-equal-subset-sum](https://github.com/stanleypangg/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0473-matchsticks-to-square](https://github.com/stanleypangg/Leetcode/tree/master/0473-matchsticks-to-square) |
+| [0542-01-matrix](https://github.com/stanleypangg/Leetcode/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/stanleypangg/Leetcode/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/stanleypangg/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0935-knight-dialer](https://github.com/stanleypangg/Leetcode/tree/master/0935-knight-dialer) |
