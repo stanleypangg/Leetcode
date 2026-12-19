@@ -183,6 +183,7 @@
 | [1833-maximum-ice-cream-bars](https://github.com/stanleypangg/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [1834-minimum-number-of-people-to-teach](https://github.com/stanleypangg/Leetcode/tree/master/1834-minimum-number-of-people-to-teach) |
 | [1889-minimum-space-wasted-from-packaging](https://github.com/stanleypangg/Leetcode/tree/master/1889-minimum-space-wasted-from-packaging) |
+| [1905-count-sub-islands](https://github.com/stanleypangg/Leetcode/tree/master/1905-count-sub-islands) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/stanleypangg/Leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1958-check-if-move-is-legal](https://github.com/stanleypangg/Leetcode/tree/master/1958-check-if-move-is-legal) |
 | [1962-single-threaded-cpu](https://github.com/stanleypangg/Leetcode/tree/master/1962-single-threaded-cpu) |
@@ -915,6 +916,7 @@
 | [1414-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/stanleypangg/Leetcode/tree/master/1414-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1730-shortest-path-to-get-food](https://github.com/stanleypangg/Leetcode/tree/master/1730-shortest-path-to-get-food) |
 | [1791-richest-customer-wealth](https://github.com/stanleypangg/Leetcode/tree/master/1791-richest-customer-wealth) |
+| [1905-count-sub-islands](https://github.com/stanleypangg/Leetcode/tree/master/1905-count-sub-islands) |
 | [1958-check-if-move-is-legal](https://github.com/stanleypangg/Leetcode/tree/master/1958-check-if-move-is-legal) |
 | [1972-rotating-the-box](https://github.com/stanleypangg/Leetcode/tree/master/1972-rotating-the-box) |
 | [1992-find-all-groups-of-farmland](https://github.com/stanleypangg/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -1154,6 +1156,7 @@
 | [1544-count-good-nodes-in-binary-tree](https://github.com/stanleypangg/Leetcode/tree/master/1544-count-good-nodes-in-binary-tree) |
 | [1624-clone-binary-tree-with-random-pointer](https://github.com/stanleypangg/Leetcode/tree/master/1624-clone-binary-tree-with-random-pointer) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/stanleypangg/Leetcode/tree/master/1743-restore-the-array-from-adjacent-pairs) |
+| [1905-count-sub-islands](https://github.com/stanleypangg/Leetcode/tree/master/1905-count-sub-islands) |
 | [1973-count-nodes-equal-to-sum-of-descendants](https://github.com/stanleypangg/Leetcode/tree/master/1973-count-nodes-equal-to-sum-of-descendants) |
 | [1992-find-all-groups-of-farmland](https://github.com/stanleypangg/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/stanleypangg/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -1225,6 +1228,7 @@
 | [1544-count-good-nodes-in-binary-tree](https://github.com/stanleypangg/Leetcode/tree/master/1544-count-good-nodes-in-binary-tree) |
 | [1624-clone-binary-tree-with-random-pointer](https://github.com/stanleypangg/Leetcode/tree/master/1624-clone-binary-tree-with-random-pointer) |
 | [1730-shortest-path-to-get-food](https://github.com/stanleypangg/Leetcode/tree/master/1730-shortest-path-to-get-food) |
+| [1905-count-sub-islands](https://github.com/stanleypangg/Leetcode/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/stanleypangg/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2445-reachable-nodes-with-restrictions](https://github.com/stanleypangg/Leetcode/tree/master/2445-reachable-nodes-with-restrictions) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/stanleypangg/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -1669,6 +1673,7 @@
 | [1085-the-earliest-moment-when-everyone-become-friends](https://github.com/stanleypangg/Leetcode/tree/master/1085-the-earliest-moment-when-everyone-become-friends) |
 | [1254-number-of-closed-islands](https://github.com/stanleypangg/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1258-synonymous-sentences](https://github.com/stanleypangg/Leetcode/tree/master/1258-synonymous-sentences) |
+| [1905-count-sub-islands](https://github.com/stanleypangg/Leetcode/tree/master/1905-count-sub-islands) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/stanleypangg/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/stanleypangg/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/stanleypangg/Leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
