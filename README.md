@@ -115,6 +115,7 @@
 | [0697-degree-of-an-array](https://github.com/stanleypangg/Leetcode/tree/master/0697-degree-of-an-array) |
 | [0721-accounts-merge](https://github.com/stanleypangg/Leetcode/tree/master/0721-accounts-merge) |
 | [0723-candy-crush](https://github.com/stanleypangg/Leetcode/tree/master/0723-candy-crush) |
+| [0724-find-pivot-index](https://github.com/stanleypangg/Leetcode/tree/master/0724-find-pivot-index) |
 | [0729-my-calendar-i](https://github.com/stanleypangg/Leetcode/tree/master/0729-my-calendar-i) |
 | [0733-flood-fill](https://github.com/stanleypangg/Leetcode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/stanleypangg/Leetcode/tree/master/0735-asteroid-collision) |
@@ -682,6 +683,7 @@
 | [0304-range-sum-query-2d-immutable](https://github.com/stanleypangg/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0370-range-addition](https://github.com/stanleypangg/Leetcode/tree/master/0370-range-addition) |
 | [0560-subarray-sum-equals-k](https://github.com/stanleypangg/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/stanleypangg/Leetcode/tree/master/0724-find-pivot-index) |
 | [0912-random-pick-with-weight](https://github.com/stanleypangg/Leetcode/tree/master/0912-random-pick-with-weight) |
 | [1046-max-consecutive-ones-iii](https://github.com/stanleypangg/Leetcode/tree/master/1046-max-consecutive-ones-iii) |
 | [1184-car-pooling](https://github.com/stanleypangg/Leetcode/tree/master/1184-car-pooling) |
