@@ -1656,6 +1656,7 @@
 | [0547-number-of-provinces](https://github.com/stanleypangg/Leetcode/tree/master/0547-number-of-provinces) |
 | [0802-find-eventual-safe-states](https://github.com/stanleypangg/Leetcode/tree/master/0802-find-eventual-safe-states) |
 | [1229-shortest-path-with-alternating-colors](https://github.com/stanleypangg/Leetcode/tree/master/1229-shortest-path-with-alternating-colors) |
+| [1791-find-center-of-star-graph](https://github.com/stanleypangg/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/stanleypangg/Leetcode/tree/master/2093-minimum-cost-to-reach-city-with-discounts) |
 | [2285-maximum-total-importance-of-roads](https://github.com/stanleypangg/Leetcode/tree/master/2285-maximum-total-importance-of-roads) |
 | [2392-build-a-matrix-with-conditions](https://github.com/stanleypangg/Leetcode/tree/master/2392-build-a-matrix-with-conditions) |
