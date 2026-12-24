@@ -1,10 +1,10 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-        unordered_set<int> hashset;
-        for (int num : nums) {
-            if (hashset.contains(num)) return true;
-            hashset.insert(num);
+        std::unordered_set<int> set;
+        for (int n : nums) {
+            if (set.contains(n)) return true;
+            set.insert(n);
         }
         return false;
     }
