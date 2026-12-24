@@ -5,7 +5,7 @@ public:
         std::vector<int> res(n, 1);
 
         int pre = 1;
-        for (std::size_t i = 0; i < n; i++) {
+        for (std::size_t i = 0; i < n; ++i) {
             res[i] *= pre;
             pre *= nums[i];
         }
