@@ -1740,4 +1740,8 @@
 |  |
 | ------- |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/stanleypangg/Leetcode/tree/master/2093-minimum-cost-to-reach-city-with-discounts) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/stanleypangg/Leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
