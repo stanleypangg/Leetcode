@@ -11,7 +11,7 @@ public:
         }
 
         int post = 1;
-        for (int i = static_cast<int>(nums.size() - 1); i >= 0; --i) {
+        for (int i = static_cast<int>(nums.size()) - 1; i >= 0; --i) {
             res[i] *= post;
             post *= nums[i];
         }
