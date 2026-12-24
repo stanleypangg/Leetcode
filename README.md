@@ -187,6 +187,7 @@
 | [1834-minimum-number-of-people-to-teach](https://github.com/stanleypangg/Leetcode/tree/master/1834-minimum-number-of-people-to-teach) |
 | [1889-minimum-space-wasted-from-packaging](https://github.com/stanleypangg/Leetcode/tree/master/1889-minimum-space-wasted-from-packaging) |
 | [1905-count-sub-islands](https://github.com/stanleypangg/Leetcode/tree/master/1905-count-sub-islands) |
+| [1929-concatenation-of-array](https://github.com/stanleypangg/Leetcode/tree/master/1929-concatenation-of-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/stanleypangg/Leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1958-check-if-move-is-legal](https://github.com/stanleypangg/Leetcode/tree/master/1958-check-if-move-is-legal) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/stanleypangg/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -456,6 +457,7 @@
 | [1642-water-bottles](https://github.com/stanleypangg/Leetcode/tree/master/1642-water-bottles) |
 | [1708-design-parking-system](https://github.com/stanleypangg/Leetcode/tree/master/1708-design-parking-system) |
 | [1801-number-of-orders-in-the-backlog](https://github.com/stanleypangg/Leetcode/tree/master/1801-number-of-orders-in-the-backlog) |
+| [1929-concatenation-of-array](https://github.com/stanleypangg/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2043-simple-bank-system](https://github.com/stanleypangg/Leetcode/tree/master/2043-simple-bank-system) |
 | [2058-concatenation-of-array](https://github.com/stanleypangg/Leetcode/tree/master/2058-concatenation-of-array) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/stanleypangg/Leetcode/tree/master/2075-decode-the-slanted-ciphertext) |
